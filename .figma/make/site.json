@@ -1,0 +1,10 @@
+{
+  "description": "Effortlessly convert prompts into structured text files, enabling users to generate organized content line by line for improved clarity and efficiency.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

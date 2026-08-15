@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-background: #0A0404; /* Deep, cinematic background */
+  --color-foreground: #FDFBF7; /* Warm Cream */
+  --color-card: #150808; /* Slightly lighter deep maroon */
+  --color-card-foreground: #FDFBF7;
+  --color-primary: #C5A059; /* Metallic Gold */
+  --color-primary-foreground: #0A0404;
+  --color-secondary: #8B1E1E; /* Crimson / Saffron blend */
+  --color-secondary-foreground: #FDFBF7;
+  --color-muted: #1A0D0D;
+  --color-muted-foreground: #A69B9B;
+  --color-accent: #E37D2E; /* Saffron emphasis */
+  --color-accent-foreground: #FDFBF7;
+  --color-border: #2A1717;
+  --color-ring: #C5A059;
+
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-pill: 9999px;
+
+  /* Custom Drop Shadows for Cinematic Feel */
+  --shadow-cinematic: 0 20px 40px -10px rgba(197, 160, 89, 0.15), 0 0 20px rgba(197, 160, 89, 0.05);
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-elevated: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+}
+
+@layer base {
+  :root {
+    --background: #0A0404;
+    --foreground: #FDFBF7;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(197, 160, 89, 0.3);
+  }
+  
+  .glass-panel {
+    background: rgba(21, 8, 8, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(197, 160, 89, 0.1);
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+@layer base {
+  *:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
